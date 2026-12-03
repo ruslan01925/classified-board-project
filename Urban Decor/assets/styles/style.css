@@ -1,0 +1,196 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: rgb(248, 248, 248);
+    
+}
+.header{
+    width: 80vw;
+    margin: 0 auto;
+    border-bottom: 1px gray solid;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header .right a{
+    text-decoration: none;
+    color: black;
+    border: 1px grey solid;
+    padding: 0.5vw;
+    border-radius: 0.2vw;
+    background-color: white;
+    margin: 0 0.2vw;
+    transition: 0.2s background-color;
+}
+.header .right a:hover{
+    background-color: rgb(194, 194, 194);
+}
+.menu{
+    width: 80vw;
+    margin: 0 auto;
+    margin-top: 2vw;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.menu a{
+    text-decoration: none;
+    color: rgb(167, 167, 167);
+    padding: 1vw ;
+    font-size: 1vw;
+}
+.main {
+    width: 80vw;
+    border-radius: 1vw;
+    margin:  0 auto ;
+    margin-top: 3vw;
+    display: flex;
+    justify-content: space-between;
+}
+.main .left{
+    width: 55vw;
+    padding: 2.5vw;
+    margin-top: -2.5vw;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(17vw, 1fr));
+    gap: 2vw;
+    justify-content: center;
+}
+.main .left .block{
+    margin-bottom: 2vw;
+    background-color: white;
+    border-radius: 1vw;
+    transition: 0.3s transform;
+    border: 0.05vw rgb(206, 206, 206) solid;
+    display: flex;
+    flex-direction: column;
+}
+.main .left .block:hover{
+    transform: translate(0px, -10px);
+}
+.main .left .block .pictures {
+    width: 17vw;
+    height: 10vw;
+    border-radius: 1vw 1vw 0vw 0vw;
+    background-color: rgb(165, 165, 165);
+    position: relative;
+}
+.main .left .block .pictures p{
+    position: absolute;
+    right: 5%;
+    top: 5%;
+    background-color: rgb(255, 0, 0);
+    margin: 0;
+    padding: 0.4vw;
+    color: white;
+    border-radius: 0.4vw;
+}
+.main .left .block .inf{
+    padding-left: 1vw;
+}
+.main .left .block .inf .category{
+    color: rgb(148, 148, 148);
+    font-size: 0.9vw;
+}
+.main .left .block .inf .name{
+    font-size: 1.4vw;
+}
+.main .left .block .inf .cost{
+    font-size: 1.2vw;
+}
+.main .left .block .add{
+    font-size: 1.2vw;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    background-color: rgb(65, 65, 255);
+    color: white;
+    padding: 0.4vw;
+    width: 10vw;
+    margin: 0 auto;
+    border-radius: 0.5vw;
+    margin-bottom: 1vw;
+}
+.main .right{
+    width: 17.5vw;
+    padding: 2.5vw 2.5vw 2.5vw 0vw;
+    background-color: rgb(255, 255, 255);
+}
+.main .right h2{
+     padding-left: 1vw;
+     margin-top: -1vw;
+}
+.main .right h3{
+    padding-left: 1vw;
+}
+.main .right .checkbox{
+    padding-left: 1vw;
+    padding-top: 0.4vw;
+}
+.main .right .range{
+    width: 16vw;
+   margin-left: 2vw;
+}
+.main .right .a{
+    padding-top: 1vw;
+    display: flex;
+    justify-content: space-evenly;
+}   
+.main .right .a .Apply{
+    text-decoration: none;
+    background-color: rgb(100, 100, 255);
+    color: white;
+    padding: 0.6vw 2.4vw;
+    border-radius: 0.3vw;
+}
+.main .right .a .Reset{
+    text-decoration: none;
+    background-color: rgb(228, 228, 228);
+    color: rgb(0, 0, 0);
+    padding: 0.6vw 2.4vw;
+    border-radius: 0.3vw;
+    margin-right: -2.5vw;
+}
+.footer{
+    background-color: rgb(255, 255, 255);
+    width: 80vw;
+    margin: 0 auto;
+    border-top: 0.01vw rgb(182, 182, 182) solid;
+    margin-top: 2.5vw;
+}
+.footer .info{
+    width: 50vw;
+    display: flex;
+    justify-content: space-between;
+    padding: 3vw;
+    
+}
+.footer .info div{
+    width: 5vw;
+    
+}
+.footer .info div a{
+    color: black;
+    text-decoration: none;
+    color: rgb(190, 190, 190);
+    display: inline-block;
+    margin: 0.5vw 0vw ;
+}
+.footer .info div a:hover{
+    color: rgb(103, 103, 255);
+}
+.urbandecor{
+    background-color: white;
+    border-top: 0.01vw rgb(182, 182, 182) solid;
+    width: 80vw;
+    margin: 0 auto;
+    
+}
+.urbandecor p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5vw 0vw;
+    color: rgb(190, 190, 190);
+}
