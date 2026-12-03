@@ -1,0 +1,11 @@
+#include <iostream>;
+using namespace std;
+int main(){
+    long double sum;
+    bool status;
+    if (sum > 1000 && statu == true){
+        std::cout << "Скидка 10%" << std::endl;
+    }
+    else{
+        std::cout << "Скидка 0%" << std::endl;
+    }
